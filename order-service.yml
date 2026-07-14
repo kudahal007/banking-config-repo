@@ -1,0 +1,22 @@
+server:
+  port:
+    8081
+
+spring:
+  application:
+    name:
+      order-service
+
+  datasource:
+    url:
+      jdbc:mysql://mysql:3306/orderdb
+    username:
+      order_user
+    password:
+      ${ORDER_DB_PASSWORD}
+
+eureka:
+  client:
+    service-url:
+      defaultZone:
+        http://discovery-server:8761/eureka
