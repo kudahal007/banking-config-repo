@@ -11,7 +11,7 @@ spring:
     url:
       jdbc:mysql://mysql:3306/orderdb
     username:
-      order_user
+      root
     password:
       ${ORDER_DB_PASSWORD}
 
