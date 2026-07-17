@@ -1,7 +1,20 @@
-spring:
-  datasource:
-    driver-class-name:
-      com.mysql.cj.jdbc.Driver
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include:
+          - health
+          - info
+          - metrics
+          - prometheus
+  endpoint:
+    health:
+      show-health: always
 
 logging:
   level:
